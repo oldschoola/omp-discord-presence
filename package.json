@@ -1,0 +1,50 @@
+{
+  "name": "omp-discord-presence",
+  "version": "0.1.2",
+  "description": "Discord Rich Presence for Oh My Pi coding sessions.",
+  "type": "module",
+  "omp": {
+    "extensions": [
+      "./dist/index.js"
+    ]
+  },
+  "scripts": {
+    "build": "bun build ./src/index.ts --outdir ./dist --target bun --format esm --packages external",
+    "test": "bun test",
+    "check": "bun test && bun run build"
+  },
+  "keywords": [
+    "oh-my-pi",
+    "omp",
+    "discord",
+    "rich-presence",
+    "coding-agent",
+    "plugin"
+  ],
+  "license": "MIT",
+  "author": "oldschoola",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/oldschoola/omp-discord-presence.git"
+  },
+  "bugs": {
+    "url": "https://github.com/oldschoola/omp-discord-presence/issues"
+  },
+  "homepage": "https://github.com/oldschoola/omp-discord-presence#readme",
+  "dependencies": {
+    "@xhayper/discord-rpc": "^1.3.1"
+  },
+  "devDependencies": {
+    "@types/bun": "latest",
+    "typescript": "^5.9.3"
+  },
+  "engines": {
+    "bun": ">=1.3.14"
+  },
+  "files": [
+    "dist",
+    "src",
+    "README.md",
+    "LICENSE"
+  ]
+}
